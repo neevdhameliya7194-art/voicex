@@ -4,6 +4,7 @@ All notable changes to VoiceX. Newest first.
 
 ## [0.1.2] - 2026-12-07
 ### Added
+- **Linux version**: one-file AppImage. VoiceX makes its own virtual mic (no VB-CABLE needed) and updates itself.
 - VB-CABLE (the free virtual mic by VB-Audio, www.vb-cable.com) is now included in the installer and
   installed for you, so there's no separate download. VB-CABLE is a donationware, all participations are welcome.
 - Settings and the quick-start guide have an **Install VB-CABLE** button if you skipped it
