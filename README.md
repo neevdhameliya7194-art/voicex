@@ -1,14 +1,15 @@
 <div align="center">
 
-<img src="assets/social-preview.png" alt="VoiceX: free live voice changer for Windows and Linux" width="100%">
+<img src="assets/social-preview.png" alt="VoiceX: free live voice changer for Windows, Mac and Linux" width="100%">
 
-# VoiceX: free real-time voice changer for Windows and Linux
+# VoiceX: free real-time voice changer for Windows, Mac and Linux
 
 **Change your voice live in Discord, games, Zoom and Google Meet.** It has realistic AI voices,
 14 fun effect voices and a 700+ meme soundboard, and it's free, with no ads and no watermark.
 
 [![Download](https://img.shields.io/github/v/release/neevdhameliya7194-art/voicex?label=Download&style=for-the-badge&color=ff2e88)](https://github.com/neevdhameliya7194-art/voicex/releases/latest)
 [![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows)](#requirements)
+[![macOS](https://img.shields.io/badge/macOS-12%2B-555555?style=for-the-badge&logo=apple)](#mac)
 [![Linux](https://img.shields.io/badge/Linux-AppImage-f5a623?style=for-the-badge&logo=linux&logoColor=white)](#linux)
 [![Downloads](https://img.shields.io/github/downloads/neevdhameliya7194-art/voicex/total?style=for-the-badge&color=7a2bff)](https://github.com/neevdhameliya7194-art/voicex/releases)
 
@@ -33,6 +34,15 @@ You don't need admin rights. The installer checks your PC and suggests:
 |---|---|---|
 | **Full** | everything, plus realistic AI voices (about 4 GB downloaded during setup) | PCs with an NVIDIA graphics card |
 | **Lite** | all effect voices, soundboard, type-to-talk and recording | any other Windows PC |
+
+### Mac
+Download from [**Releases**](https://github.com/neevdhameliya7194-art/voicex/releases/latest) (macOS 12 or newer), open it and drag **VoiceX** into **Applications**:
+- **`VoiceX-<version>-arm64.dmg`** for Macs with Apple M1, M2, M3, M4 or newer
+- **`VoiceX-<version>-x86_64.dmg`** for Intel Macs
+- **First open:** VoiceX isn't signed with a paid Apple certificate, so macOS stops it once. Click **Done**, then go to System Settings → Privacy & Security, scroll down and click **Open Anyway**. You only do this once.
+- **Virtual mic:** VB-CABLE for Mac (free, by VB-Audio) is included. In VoiceX click **Install VB-CABLE**, follow its installer and restart your Mac once. Then pick **VB-Cable** as your microphone in Discord or Zoom. BlackHole works too.
+- **Hotkeys** need System Settings → Privacy & Security → **Accessibility** → VoiceX turned on.
+- AI voices are Windows-only for now. Effect voices, soundboard, type-to-talk and recording all work.
 
 ### Linux
 Download **`VoiceX-<version>-x86_64.AppImage`** from [**Releases**](https://github.com/neevdhameliya7194-art/voicex/releases/latest), then:
@@ -71,7 +81,7 @@ chmod +x VoiceX-*-x86_64.AppImage && ./VoiceX-*-x86_64.AppImage
 </p>
 
 ## Requirements
-- Windows 10 or 11 (64-bit), or **Linux** (64-bit, with PipeWire or PulseAudio: Ubuntu 22.04+, Fedora, Mint, Debian 12, Arch…)
+- Windows 10 or 11 (64-bit), **macOS 12+** (Apple Silicon or Intel), or **Linux** (64-bit, with PipeWire or PulseAudio: Ubuntu 22.04+, Fedora, Mint, Debian 12, Arch…)
 - Headphones (recommended, so your speakers don't feed back into the mic)
 - **For AI voices:** an NVIDIA graphics card. The effect voices and everything else work on any PC.
 
