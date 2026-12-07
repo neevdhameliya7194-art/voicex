@@ -34,7 +34,7 @@ You don't need admin rights. The installer checks your PC and suggests:
 | **Lite** | all effect voices, soundboard, type-to-talk and recording | any other Windows PC |
 
 ## Use it in 30 seconds
-1. Install the free virtual mic **[VB-CABLE](https://vb-audio.com/Cable/)**. VoiceX's quick-start guide walks you through it.
+1. Run the installer and keep **Install VB-CABLE** ticked. It's the free virtual mic that lets other apps hear VoiceX, and it's included, so there's nothing extra to download. Windows asks for permission once.
 2. Open VoiceX, pick your microphone and click a voice, for example **Demon**.
 3. In Discord (or your game or Zoom), set your microphone to **CABLE Output**.
 4. Talk. Friends hear the new voice. Press **Ctrl+Alt+V** at any time to switch back to your real voice.
@@ -72,6 +72,8 @@ You don't need admin rights. The installer checks your PC and suggests:
 ## FAQ
 **Is it really free?** Yes. It has no trial, no ads and no watermark.
 
+**Do I need to download VB-CABLE separately?** No. The VoiceX installer includes VB-CABLE by VB-Audio and installs it for you. If you skipped it, use Settings → **Install VB-CABLE**. If "CABLE Output" doesn't show up, restart your PC once.
+
 **Discord can't hear the changed voice.** In Discord, go to Settings → Voice & Video → Input Device → **CABLE Output (VB-Audio Virtual Cable)**.
 
 **Is the AI voice delayed?** A little (a fraction of a second), depending on your graphics card. The effect voices are instant.
@@ -85,7 +87,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and the [CHANGELOG](CHANGELOG.md).
 If VoiceX made you laugh, please **⭐ star this repo**. It helps other people find it.
 
 ## Credits
-VB-CABLE by VB-Audio (donationware, not bundled) · AI voices: [Applio](https://github.com/IAHispano/Applio) / RVC (MIT) ·
+VB-CABLE by VB-Audio, [www.vb-cable.com](https://vb-cable.com) (included as is; VB-CABLE is a donationware, all participations are welcome) · AI voices: [Applio](https://github.com/IAHispano/Applio) / RVC (MIT) ·
 Mic cleanup: RNNoise · Built with Python, PySide6 (Qt) and PyTorch. Full credits are installed with the app (`CREDITS.txt`).
 Please don't use any voice to pretend to be a real person.
 

@@ -2,6 +2,12 @@
 
 All notable changes to VoiceX. Newest first.
 
+## [0.1.2] - 2026-12-07
+### Added
+- VB-CABLE (the free virtual mic by VB-Audio, www.vb-cable.com) is now included in the installer and
+  installed for you, so there's no separate download. VB-CABLE is a donationware, all participations are welcome.
+- Settings and the quick-start guide have an **Install VB-CABLE** button if you skipped it
+
 ## [0.1.1] - 2026-12-05
 ### Added
 - Smooth page transitions: pages slide and fade in piece by piece
@@ -25,5 +31,6 @@ All notable changes to VoiceX. Newest first.
 - Studio: change the voice of audio files and train your own AI voice
 - Full / Lite installer that checks your PC, plus automatic updates
 
+[0.1.2]: https://github.com/neevdhameliya7194-art/voicex/releases/tag/v0.1.2
 [0.1.1]: https://github.com/neevdhameliya7194-art/voicex/releases/tag/v0.1.1
 [0.1.0]: https://github.com/neevdhameliya7194-art/voicex/releases/tag/v0.1.0
