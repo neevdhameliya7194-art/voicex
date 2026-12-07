@@ -1,0 +1,24 @@
+VoiceX Freeware License
+
+Copyright (c) 2026 Neev Dhameliya. All rights reserved.
+
+VoiceX is free software in the sense of "free of charge", not open source.
+
+You MAY:
+  - download, install and use VoiceX for free, for personal or commercial purposes
+    (streaming, videos, calls, games);
+  - share the official installer from this repository's Releases page, unchanged.
+
+You may NOT:
+  - sell VoiceX, or bundle it with something you sell;
+  - modify, decompile, reverse engineer or redistribute changed copies of VoiceX;
+  - use VoiceX to impersonate a real person, deceive, harass, or break any law.
+
+Third-party components keep their own licenses; see CREDITS.txt installed with VoiceX
+(Applio/RVC - MIT, PySide6/Qt - LGPL v3, FFmpeg - GPL, RNNoise - BSD, and others).
+VB-CABLE is a separate product by VB-Audio and is not included.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
