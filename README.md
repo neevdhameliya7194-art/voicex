@@ -42,7 +42,7 @@ Download from [**Releases**](https://github.com/neevdhameliya7194-art/voicex/rel
 - **First open:** VoiceX isn't signed with a paid Apple certificate, so macOS stops it once. Click **Done**, then go to System Settings → Privacy & Security, scroll down and click **Open Anyway**. You only do this once.
 - **Virtual mic:** VB-CABLE for Mac (free, by VB-Audio) is included. In VoiceX click **Install VB-CABLE**, follow its installer and restart your Mac once. Then pick **VB-Cable** as your microphone in Discord or Zoom. BlackHole works too.
 - **Hotkeys** need System Settings → Privacy & Security → **Accessibility** → VoiceX turned on.
-- AI voices are Windows-only for now. Effect voices, soundboard, type-to-talk and recording all work.
+- **AI voices on Apple Silicon** (M1 or newer, macOS 14+): they run on your Mac's own graphics chip, no NVIDIA card needed. Click an AI voice and VoiceX offers a free one-time download (about 1.1 GB). Macs start in **Gaming** quality, which keeps up on the Apple graphics chip. Intel Macs get everything except AI voices.
 
 ### Linux
 Download **`VoiceX-<version>-x86_64.AppImage`** from [**Releases**](https://github.com/neevdhameliya7194-art/voicex/releases/latest), then:
@@ -52,7 +52,7 @@ chmod +x VoiceX-*-x86_64.AppImage && ./VoiceX-*-x86_64.AppImage
 (Or right-click the file → Properties → *Allow executing as program*, then double-click it.)
 - **No VB-CABLE needed.** VoiceX makes its own **VoiceX Virtual Mic** through PipeWire / PulseAudio. In Discord, choose it as your microphone.
 - Type-to-talk uses espeak-ng: `sudo apt install espeak-ng` (or your distro's package).
-- Hotkeys work in X11 and XWayland apps. AI voices are Windows-only for now. Effect voices, soundboard, type-to-talk and recording all work.
+- Hotkeys work in X11 and XWayland apps. AI voices aren't on Linux yet. Effect voices, rooms, soundboard, type-to-talk and recording all work.
 - VoiceX updates itself on Linux too.
 
 ## Use it in 30 seconds
@@ -67,6 +67,9 @@ chmod +x VoiceX-*-x86_64.AppImage && ./VoiceX-*-x86_64.AppImage
 | | |
 |---|---|
 | 🎭 **Voices** | Realistic AI voices (RVC) plus Robot, Demon, Chipmunk, Alien, Ghost, Radio, Telephone, Giant and more |
+| 🎶 **Auto-Tune** | Sing and every note snaps perfectly in tune, like pop and rap hits. **Studio Singer** keeps it gentle and natural |
+| 🏟️ **Rooms** | Put any voice, AI voices too, in a bathroom, concert hall, stadium or cave, behind a wall, on a phone call, on the radio or on a walkie-talkie |
+| 📺 **Stream tools** | Show your current voice on stream (OBS Browser Source), a control panel for OBS docks, and links for Stream Deck buttons. Only your own computer can use them |
 | 🔊 **Soundboard** | 700+ meme sounds, or add your own. Give any sound a hotkey, and it plays even while you're muted |
 | 💬 **Type to talk** | Type a sentence and VoiceX speaks it into the call, in your current voice |
 | 🎙️ **Studio** | Record yourself, change the voice of an audio file, or **train your own AI voice** |
@@ -83,7 +86,7 @@ chmod +x VoiceX-*-x86_64.AppImage && ./VoiceX-*-x86_64.AppImage
 ## Requirements
 - Windows 10 or 11 (64-bit), **macOS 12+** (Apple Silicon or Intel), or **Linux** (64-bit, with PipeWire or PulseAudio: Ubuntu 22.04+, Fedora, Mint, Debian 12, Arch…)
 - Headphones (recommended, so your speakers don't feed back into the mic)
-- **For AI voices:** an NVIDIA graphics card. The effect voices and everything else work on any PC.
+- **For AI voices:** an NVIDIA graphics card on Windows, or an Apple Silicon Mac (M1 or newer, macOS 14+). The effect voices and everything else work on any computer.
 
 ## Privacy
 - **Your voice never leaves your PC.** All voice changing happens on your computer.
@@ -97,6 +100,8 @@ chmod +x VoiceX-*-x86_64.AppImage && ./VoiceX-*-x86_64.AppImage
 **Do I need to download VB-CABLE separately?** No. The VoiceX installer includes VB-CABLE by VB-Audio and installs it for you. If you skipped it, use Settings → **Install VB-CABLE**. If "CABLE Output" doesn't show up, restart your PC once.
 
 **Discord can't hear the changed voice.** In Discord, go to Settings → Voice & Video → Input Device → **CABLE Output (VB-Audio Virtual Cable)**.
+
+**How do I show my voice on stream?** Smart → **Stream tools** → turn it on and copy the *On-stream label* link. In OBS: Sources → ＋ → Browser → paste it. For a Stream Deck, right-click a voice or sound in VoiceX → **Copy stream link**, then use a *Website* action with *GET request in background* ticked.
 
 **Is the AI voice delayed?** A little (a fraction of a second), depending on your graphics card. The effect voices are instant.
 

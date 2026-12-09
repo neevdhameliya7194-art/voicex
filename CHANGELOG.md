@@ -2,6 +2,17 @@
 
 All notable changes to VoiceX. Newest first.
 
+## [0.1.3] - 2026-12-09
+### Added
+- **Auto-Tune** voice: sing and every note snaps onto a perfect note, like pop and rap hits. **Studio Singer** gently keeps singing in tune, with a soft double and a studio echo. Both are in the new **Music** filter.
+- **Rooms** for every voice, AI voices too: bathroom, concert hall, stadium, cave, through a wall, phone call, radio and walkie-talkie (with the "kssht" when you stop talking). Pick one under Effects → Room, from the tray menu, or save it in a profile.
+- **Stream tools** (Smart page): an on-stream label that shows your current voice (OBS Browser Source), a control panel with buttons for every voice, room and sound (OBS Custom Browser Dock or any browser), and links for Stream Deck, Touch Portal or Bitfocus Companion buttons. Off until you turn it on, only your own computer can use it, and every link has a secret key.
+- **AI voices on Apple Silicon Macs** (M1 or newer, macOS 14+): they run on the Mac's own graphics chip, in Gaming quality so they keep up. Click an AI voice to start the free one-time download (about 1.1 GB). Making new AI voices still needs Windows with an NVIDIA card.
+
+### Changed
+- "Hear a sample" plays the voice in the room you picked.
+- Small windows: the voice filters and the bottom buttons no longer get cut off.
+
 ## [0.1.2] - 2026-12-07
 ### Added
 - **Mac version** (macOS 12+, Apple Silicon and Intel): VoiceX.app in a .dmg, with VB-CABLE for Mac included.
