@@ -2,6 +2,10 @@
 
 All notable changes to VoiceX. Newest first.
 
+## [0.1.4] - 2026-12-18
+### Added
+- **Favourite sounds**: hover over any sound and click its ☆ to star it. Starred sounds get their own **★ Favourites** row at the top of the soundboard (also in the right-click menu), and they come first in the stream control panel.
+
 ## [0.1.3] - 2026-12-09
 ### Added
 - **Auto-Tune** voice: sing and every note snaps onto a perfect note, like pop and rap hits. **Studio Singer** gently keeps singing in tune, with a soft double and a studio echo. Both are in the new **Music** filter.

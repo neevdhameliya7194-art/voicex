@@ -70,7 +70,7 @@ chmod +x VoiceX-*-x86_64.AppImage && ./VoiceX-*-x86_64.AppImage
 | 🎶 **Auto-Tune** | Sing and every note snaps perfectly in tune, like pop and rap hits. **Studio Singer** keeps it gentle and natural |
 | 🏟️ **Rooms** | Put any voice, AI voices too, in a bathroom, concert hall, stadium or cave, behind a wall, on a phone call, on the radio or on a walkie-talkie |
 | 📺 **Stream tools** | Show your current voice on stream (OBS Browser Source), a control panel for OBS docks, and links for Stream Deck buttons. Only your own computer can use them |
-| 🔊 **Soundboard** | 700+ meme sounds, or add your own. Give any sound a hotkey, and it plays even while you're muted |
+| 🔊 **Soundboard** | 700+ meme sounds, or add your own. Star your favourites to keep them at the top, give any sound a hotkey, and it plays even while you're muted |
 | 💬 **Type to talk** | Type a sentence and VoiceX speaks it into the call, in your current voice |
 | 🎙️ **Studio** | Record yourself, change the voice of an audio file, or **train your own AI voice** |
 | ⚡ **Smart** | Push-to-talk, profiles, a different voice for each app, and an on-screen overlay for games |
